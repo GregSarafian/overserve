@@ -22,7 +22,7 @@ Start a new chat in your coding agent, then paste this prompt.
 
 Installing the skill gives your agent the instructions. Your website changes when you ask the agent to apply them.
 
-![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/main/assets/safari.png)
+![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/main/assets/safari.png?v=111)
 
 *Safari screenshots from Xcode’s iPhone Duo simulator, iOS 27.2.*
 
@@ -53,7 +53,7 @@ For a user-wide install, add `-g` to update or uninstall. Uninstalling leaves yo
 
 OverServe fetches the [current instructions](https://sarafian.me/overserve/SKILL.md) on install and update. Review them before use. Changes to the instructions can ship independently of the npm installer. A project install can create a shared `.agents/skills/overserve` folder, agent-specific links and a `skills-lock.json` entry. No website runtime dependency is required.
 
-The skill targets Safari on the cover display in portrait and landscape. The technique was tested in the simulator. Verify on your target device, especially after iOS updates. The inner display, Split View and other browsers keep their normal layout.
+The skill covers carousels, marquees, maps, loading screens and overlays that clip at the toolbar. It targets Safari on the cover display in portrait and landscape. The technique was tested in the simulator. Verify on your target device, especially after iOS updates. The inner display, Split View and other browsers keep their normal layout.
 
 ## Credits
 
