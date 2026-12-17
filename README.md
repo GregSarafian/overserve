@@ -1,4 +1,4 @@
-[![OverServe](https://raw.githubusercontent.com/GregSarafian/overserve/main/assets/header.png)](https://sarafian.me/overserve/)
+[![OverServe](https://raw.githubusercontent.com/GregSarafian/overserve/e58fe35b28a86619e22098fac5441445a24f3d72/assets/header.png)](https://sarafian.me/overserve/)
 
 **Make websites go edge to edge in Safari on iPhone Duo.** OverServe teaches your coding agent how to extend backgrounds behind Safari’s side toolbar while keeping text and buttons within reach.
 
@@ -20,11 +20,13 @@ Start a new chat in your coding agent, then paste this prompt.
 
 > Use OverServe to extend my background behind Safari’s side toolbar on iPhone Duo. Keep text and buttons clear of the controls. Check that opening and closing a menu doesn’t bring the blank strip back.
 
-Installing the skill gives your agent the instructions. Your website changes when you ask the agent to apply them.
+Installing OverServe gives your agent instructions. Your website changes when you ask the agent to apply them.
 
-![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/e59daf8e31460a3f639363b3790f7da53d86d0f5/assets/safari.png)
+**No Xcode, simulator or physical device is required.** OverServe uses available browser checks and project tests by default. It only uses a simulator when you explicitly ask for simulator testing.
 
-*Safari screenshots from Xcode’s iPhone Duo simulator, iOS 27.2.*
+![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/e58fe35b28a86619e22098fac5441445a24f3d72/assets/safari.png)
+
+*Safari on iPhone Duo, iOS 27.2 simulator. The default page leaves a white strip. With OverServe, the landscape continues behind the controls.*
 
 ## Choose an agent directly
 
@@ -53,7 +55,7 @@ For a user-wide install, add `-g` to update or uninstall. Uninstalling leaves yo
 
 OverServe fetches the [current instructions](https://sarafian.me/overserve/SKILL.md) on install and update. Review them before use. Changes to the instructions can ship independently of the npm installer. A project install can create a shared `.agents/skills/overserve` folder, agent-specific links and a `skills-lock.json` entry. No website runtime dependency is required.
 
-The skill covers carousels, marquees, maps, loading screens and overlays that clip at the toolbar. It targets Safari on the cover display in portrait and landscape. The technique was tested in the simulator. Verify on your target device, especially after iOS updates. The inner display, Split View and other browsers keep their normal layout.
+The skill covers carousels, marquees, maps, loading screens and overlays that clip at the toolbar. It targets Safari on the cover display in portrait and landscape. Browser checks can catch clipping and layout shifts. Confirming exactly how Safari paints behind the controls takes an optional device or simulator check. The inner display, Split View and other browsers keep their normal layout.
 
 ## Credits
 
