@@ -22,7 +22,7 @@ Start a new chat in your coding agent, then paste this prompt.
 
 Installing the skill gives your agent the instructions. Your website changes when you ask the agent to apply them.
 
-![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/main/assets/safari.png?v=111)
+![Two screenshots of the same meditation page in Safari. The blank strip on the right becomes a continuous landscape behind the controls. The title and button stay in place.](https://raw.githubusercontent.com/GregSarafian/overserve/e59daf8e31460a3f639363b3790f7da53d86d0f5/assets/safari.png)
 
 *Safari screenshots from Xcode’s iPhone Duo simulator, iOS 27.2.*
 
